@@ -1,0 +1,22 @@
+# 核心数据处理
+pandas>=0.23.0
+numpy>=1.15.0
+
+# 技术指标计算
+TA-Lib>=0.4.17
+
+# 可视化
+matplotlib>=3.0.0
+
+# Oracle 数据库连接
+cx_Oracle>=7.0.0
+SQLAlchemy>=1.2.0
+
+# Excel 配置文件读取
+openpyxl>=2.5.0
+
+# Wind API（可选，模拟交易时需要）
+# WindPy  # 需要通过 Wind 终端安装
+
+# 其他（项目中可能用到）
+# scipy>=1.1.0

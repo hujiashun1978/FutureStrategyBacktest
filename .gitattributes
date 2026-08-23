@@ -1,0 +1,34 @@
+# ========================================
+# 处理换行符
+# ========================================
+* text=auto
+
+# Python 文件：强制使用 LF（Unix 风格）换行符
+*.py    text eol=lf
+*.txt   text eol=lf
+*.md    text eol=lf
+*.json  text eol=lf
+*.yml   text eol=lf
+*.yaml  text eol=lf
+*.xml   text eol=lf
+*.csv   text eol=lf
+
+# Windows 批处理脚本：保留 CRLF
+*.bat   text eol=crlf
+
+# ========================================
+# 二进制文件标记（不做 diff / 合并处理）
+# ========================================
+*.xlsx  binary
+*.xls   binary
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.gif   binary
+*.ico   binary
+*.pdf   binary
+*.wpr   binary
+*.wpu   binary
+*.pyc   binary
+*.pyo   binary
+*.so    binary
